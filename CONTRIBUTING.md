@@ -1,6 +1,6 @@
 # Contributing
 
-This is Abel's personal collection. Outside contributions are welcome if they follow the rules below.
+This is my personal collection. Outside contributions are welcome if they follow the rules below.
 
 ## Adding a skill
 

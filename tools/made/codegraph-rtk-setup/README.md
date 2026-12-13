@@ -157,7 +157,7 @@ The Skills menu lists each skill with a one-line description. Pick all,
 pick by number, or skip:
 
 ```
-Which skills? (i-have-adhd first; the rest are Abel's own skills.)
+Which skills? (i-have-adhd first; the rest are my own skills.)
   [1] i-have-adhd - ADHD output protocol: action first, numbered steps, no preamble
   [2] local-ponytail - Laziest working solution: YAGNI, stdlib first, one line before fifty
   [3] summary - /summary: six-section handoff of everything talked and done
@@ -172,7 +172,7 @@ Optional external installs (never in All — pick by number only):
 ```
 
 Bundled skills ship in the pack under `skills/` (offline, exact versions
-Abel already uses — see `skills/README.md`). Each selected skill is copied
+I already use — see `skills/README.md`). Each selected skill is copied
 whole into `<setup-skills>/<skill-name>/` and verified with a PASS / FAIL
 line per skill per setup. The `local-ui-ux-pro-max` skill includes its
 `cli/` sub-skills (4.8 MB), which its router SKILL.md points at.

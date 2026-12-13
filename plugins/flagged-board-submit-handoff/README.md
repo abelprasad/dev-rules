@@ -1,6 +1,6 @@
 # flagged-board-submit-handoff plugin
 
-Spot a flagged job board and hand off to Abel fast with a cheat sheet.
+Spot a flagged job board and hand off fast with a cheat sheet.
 
 Install inside a Claude Code session:
 

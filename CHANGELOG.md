@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 — 2026-12-12
+
+- Rewrote repo narration in first person: this is my dev workflow, so the docs say "my" and "I" instead of naming me in third person. Skill bodies still address agents about me by name, since agents read those as instructions. Author bylines unchanged.
+
 ## 0.1.3 — 2026-12-12
 
 - Renamed the repo from `skills` to `dev-rules`: this is Abel's workflow repo, meant to be cloned onto any device. Old URLs redirect. Install commands and docs updated to `abelprasad/dev-rules`; ADRs left immutable. The GitHub Pages explorer still lives at abelprasad.github.io/skills (separate site repo, API redirect covers the rename).

@@ -107,7 +107,7 @@ Optional external installs (never in All — pick by number only):
 ```
 
 Bundled skills ship in the pack under `skills/` (offline, exact versions
-Abel already uses — see `skills/README.md`). The step also prints whether
+I already use — see `skills/README.md`). The step also prints whether
 CodeGraph and RTK are installed, so one menu covers tools + skills.
 Optional external installs: **claude-mem** (`npx claude-mem install
 --setup defer`; needs Node.js; setup deferred to first session; observer

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-plugin-marketplace.json",
   "name": "abelprasad",
-  "description": "Abel Prasad's skills, tools, and plugins: everything he likes and makes, installable as Claude Code plugins.",
+  "description": "My dev workflow: skills, tools, and plugins, installable as Claude Code plugins.",
   "owner": {
     "email": "abelprasad4@gmail.com",
     "name": "Abel Prasad"
@@ -32,13 +32,13 @@
       "version": "0.1.0"
     },
     {
-      "description": "Check what Abel already owns before recommending a product.",
+      "description": "Check what I already own before recommending a product.",
       "name": "check-owned-before-recommending",
       "source": "./plugins/check-owned-before-recommending",
       "version": "0.1.0"
     },
     {
-      "description": "Spot a flagged job board and hand off to Abel fast with a cheat sheet.",
+      "description": "Spot a flagged job board and hand off fast with a cheat sheet.",
       "name": "flagged-board-submit-handoff",
       "source": "./plugins/flagged-board-submit-handoff",
       "version": "0.1.0"

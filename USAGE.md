@@ -8,7 +8,7 @@ Each skill has its own SKILL.md — read it before using it. The one-line versio
 - `summary`: `/summary` at the end of a session. `/summary <topic>` narrows it. `/summary --save <path>` writes it to a file.
 - `repo-packaging`: say "package it" before pushing a repo public. ADRs first, then CLI product, then skill bundle, then push.
 - `qa-agent`: `/qa-test <site-url> <checklist.yaml>` — or run `run-qa.bat` from `tools/made/qa-agent/`.
-- `i-have-adhd`: always on until Abel says "stop adhd mode". Action first, numbered steps, one concrete next action, lists capped at 5.
+- `i-have-adhd`: always on until I say "stop adhd mode". Action first, numbered steps, one concrete next action, lists capped at 5.
 - `check_owned_before_recommending`, `flagged_board_submit_handoff`, `screenshot_guided_portal_filing`: trigger skills — they fire when the situation matches, no command needed.
 - `local-ui-ux-pro-max`: read `cli/assets/skills/design/SKILL.md` first when a task spans more than one design area.
 - `ffmpeg-skill`, `motion-design`, `unslop`: use when the task names them — video work, motion work, or a screen that looks AI-generated.

@@ -1,6 +1,6 @@
 # dev-rules
 
-Abel's dev workflow in one repo: skills, tools, and plugins, copyable to any device and installable in one go.
+My dev workflow in one repo: skills, tools, and plugins, copyable to any device and installable in one go.
 
 Built by [Abel Prasad](https://www.linkedin.com/in/abel-prasad) — [abelprasad.dev](https://abelprasad.dev)
 
@@ -10,10 +10,10 @@ Browse it: **[abelprasad.github.io/skills](https://abelprasad.github.io/skills/)
 
 | Area | Count | What |
 | --- | --- | --- |
-| `skills/made/` | 8 | Skills Abel wrote himself |
-| `skills/liked/` | 5 vendored, 7 linked | Skills Abel likes, vendored when the license permits, linked when it doesn't |
-| `tools/made/` | 8 | Tools Abel built: scaffolds, setup packs, scripts |
-| `tools/liked/` | 2 | Tools Abel likes: CodeGraph, RTK |
+| `skills/made/` | 8 | Skills I wrote |
+| `skills/liked/` | 5 vendored, 7 linked | Skills I like, vendored when the license permits, linked when it doesn't |
+| `tools/made/` | 8 | Tools I built: scaffolds, setup packs, scripts |
+| `tools/liked/` | 2 | Tools I like: CodeGraph, RTK |
 | `plugins/` | 13 | Claude Code plugins, one per vendored skill |
 | `docs/adr/` | 6 | Architecture decisions, Nygard format |
 
@@ -96,7 +96,7 @@ Then, as Administrator:
 
 That schedules it weekly, Monday 08:00. For a JS-only repo, set `pip: false` in `config.yaml` first, or the report fills up with system packages.
 
-## Skills Abel made
+## Skills I made
 
 | Skill | One line |
 | --- | --- |
@@ -104,12 +104,12 @@ That schedules it weekly, Monday 08:00. For a JS-only repo, set `pip: false` in 
 | `summary` | `/summary`: six-section handoff of everything talked and done. |
 | `repo-packaging` | ADRs, CLI product, privacy rule, dev-copy rule, presence. |
 | `qa-agent` | Checklist QA with screenshots and a plain-English HTML report. |
-| `check-owned-before-recommending` | Check what Abel already owns before recommending a product. |
+| `check-owned-before-recommending` | Check what I already own before recommending a product. |
 | `flagged-board-submit-handoff` | Spot a flagged job board and hand off fast with a cheat sheet. |
 | `screenshot-guided-portal-filing` | File in a blocking portal with screenshots instead of driving it. |
 | `risk-tiered-review` | Review agent-written code by risk, not by line count: seven layers, fresh-context review, fast rollback. |
 
-## Skills Abel likes
+## Skills I like
 
 Vendored (license permits it, files live in this repo):
 
@@ -135,7 +135,7 @@ Linked only (license unclear, non-commercial, or installable upstream — never 
 
 The ADR skill (`architecture-decision-record`) is CC BY-NC-SA 4.0 — linked only, never vendored. It is referenced inside `repo-packaging`.
 
-## Tools Abel made
+## Tools I made
 
 | Tool | One line |
 | --- | --- |
@@ -148,7 +148,7 @@ The ADR skill (`architecture-decision-record`) is CC BY-NC-SA 4.0 — linked onl
 | `agent-worktree` | One task, one worktree, one agent: parallel Claude Code agents without shared files. |
 | `herdr-workflow` | Multi-agent Herdr layout: lead/worker/reviewer/ops panes, PRs and STATUS.md as shared state. |
 
-## Tools Abel likes
+## Tools I like
 
 | Tool | One line |
 | --- | --- |
@@ -183,9 +183,9 @@ See [INSTALL.md](INSTALL.md) for the full list, per-skill picks, and what each h
 
 In scope, deliberately:
 
-- Every skill Abel made, vendored verbatim, with its history intact.
-- Every skill Abel likes, vendored when the license clearly permits it, linked with an install command when it doesn't.
-- Every tool Abel made, self-contained, each with its own README.
+- Every skill I made, vendored verbatim, with its history intact.
+- Every skill I like, vendored when the license clearly permits it, linked with an install command when it doesn't.
+- Every tool I made, self-contained, each with its own README.
 - One plugin per vendored skill, so the whole collection installs as a marketplace.
 
 Out of scope, deliberately:

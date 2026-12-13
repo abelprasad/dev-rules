@@ -1,6 +1,6 @@
 # check-owned-before-recommending plugin
 
-Check what Abel already owns before recommending a product.
+Check what I already own before recommending a product.
 
 Install inside a Claude Code session:
 
