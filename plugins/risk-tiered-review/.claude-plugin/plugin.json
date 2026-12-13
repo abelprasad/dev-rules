@@ -1,0 +1,9 @@
+{
+  "author": {
+    "email": "abelprasad4@gmail.com",
+    "name": "Abel Prasad"
+  },
+  "description": "Review agent-written code by risk, not by line count: seven layers, fresh-context review, fast rollback.",
+  "name": "risk-tiered-review",
+  "version": "0.1.0"
+}

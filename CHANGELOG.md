@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-12
+
+- Added `risk-tiered-review` (made skill 8, plugin 13): review agent-written code by risk, not by line count. Seven layers from pre-PR verification to fast rollback, fresh-context AI review, human approval scaled by blast radius, incident loop. Modeled on Anthropic's Claude Code team practice.
+- Linked `shepherd` (chrisbanes/skills) in the liked catalog: PR babysitting loop that pairs with risk-tiered-review.
+
 ## 0.1.0 — 2026-11-16
 
 First public release. One central repo for everything Abel likes and makes.

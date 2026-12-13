@@ -10,11 +10,11 @@ Browse it: **[abelprasad.github.io/skills](https://abelprasad.github.io/skills/)
 
 | Area | Count | What |
 | --- | --- | --- |
-| `skills/made/` | 7 | Skills Abel wrote himself |
-| `skills/liked/` | 5 vendored, 6 linked | Skills Abel likes, vendored when the license permits, linked when it doesn't |
+| `skills/made/` | 8 | Skills Abel wrote himself |
+| `skills/liked/` | 5 vendored, 7 linked | Skills Abel likes, vendored when the license permits, linked when it doesn't |
 | `tools/made/` | 7 | Tools Abel built: scaffolds, setup packs, scripts |
 | `tools/liked/` | 2 | Tools Abel likes: CodeGraph, RTK |
-| `plugins/` | 12 | Claude Code plugins, one per vendored skill |
+| `plugins/` | 13 | Claude Code plugins, one per vendored skill |
 | `docs/adr/` | 6 | Architecture decisions, Nygard format |
 
 ## Work laptop setup — step by step
@@ -107,6 +107,7 @@ That schedules it weekly, Monday 08:00. For a JS-only repo, set `pip: false` in 
 | `check-owned-before-recommending` | Check what Abel already owns before recommending a product. |
 | `flagged-board-submit-handoff` | Spot a flagged job board and hand off fast with a cheat sheet. |
 | `screenshot-guided-portal-filing` | File in a blocking portal with screenshots instead of driving it. |
+| `risk-tiered-review` | Review agent-written code by risk, not by line count: seven layers, fresh-context review, fast rollback. |
 
 ## Skills Abel likes
 
@@ -130,6 +131,7 @@ Linked only (license unclear, non-commercial, or installable upstream — never 
 | `claude-mem` | `npx claude-mem install --setup defer` | Installs from npm (Apache-2.0) |
 | `security-audit` | `npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit --global` | Installs from upstream (MIT) |
 | `modern-web-guidance` | `npx modern-web-guidance@latest install` | Installs from upstream |
+| `shepherd` | `npx skills add https://github.com/chrisbanes/skills --skill shepherd` | Installs from upstream; PR babysitting loop that pairs with risk-tiered-review |
 
 The ADR skill (`architecture-decision-record`) is CC BY-NC-SA 4.0 — linked only, never vendored. It is referenced inside `repo-packaging`.
 
@@ -194,9 +196,9 @@ Out of scope, deliberately:
 ## Layout
 
 ```text
-skills/    made/ (7) + liked/ (5 vendored, 6 linked in the catalog)
+skills/    made/ (8) + liked/ (5 vendored, 7 linked in the catalog)
 tools/     made/ (7) + liked/ (CodeGraph + RTK)
-plugins/   12 Claude Code plugins, one per vendored skill
+plugins/   13 Claude Code plugins, one per vendored skill
 docs/adr/  5 architecture decisions
 scripts/   copy-install for every harness
 ```
