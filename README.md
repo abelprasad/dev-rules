@@ -27,7 +27,7 @@ Prerequisites: git, and Python 3.10+ on PATH (steps 4–7 need it).
 
 ```powershell
 git clone https://github.com/abelprasad/dev-rules
-cd skills
+cd dev-rules
 ```
 
 ### Step 2 — Local AI
