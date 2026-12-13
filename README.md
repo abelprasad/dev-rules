@@ -12,7 +12,7 @@ Browse it: **[abelprasad.github.io/skills](https://abelprasad.github.io/skills/)
 | --- | --- | --- |
 | `skills/made/` | 8 | Skills Abel wrote himself |
 | `skills/liked/` | 5 vendored, 7 linked | Skills Abel likes, vendored when the license permits, linked when it doesn't |
-| `tools/made/` | 7 | Tools Abel built: scaffolds, setup packs, scripts |
+| `tools/made/` | 8 | Tools Abel built: scaffolds, setup packs, scripts |
 | `tools/liked/` | 2 | Tools Abel likes: CodeGraph, RTK |
 | `plugins/` | 13 | Claude Code plugins, one per vendored skill |
 | `docs/adr/` | 6 | Architecture decisions, Nygard format |
@@ -146,6 +146,7 @@ The ADR skill (`architecture-decision-record`) is CC BY-NC-SA 4.0 — linked onl
 | `codegraph-rtk-setup` | Interactive installer for CodeGraph + RTK, with a Skills step. |
 | `work-laptop-local-ai` | Interactive local-AI setup for a Windows work laptop (Ollama + models). |
 | `agent-worktree` | One task, one worktree, one agent: parallel Claude Code agents without shared files. |
+| `herdr-workflow` | Multi-agent Herdr layout: lead/worker/reviewer/ops panes, PRs and STATUS.md as shared state. |
 
 ## Tools Abel likes
 
@@ -197,7 +198,7 @@ Out of scope, deliberately:
 
 ```text
 skills/    made/ (8) + liked/ (5 vendored, 7 linked in the catalog)
-tools/     made/ (7) + liked/ (CodeGraph + RTK)
+tools/     made/ (8) + liked/ (CodeGraph + RTK)
 plugins/   13 Claude Code plugins, one per vendored skill
 docs/adr/  5 architecture decisions
 scripts/   copy-install for every harness

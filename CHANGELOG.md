@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-12
+
+- Added `herdr-workflow` (made tool 8): multi-agent Herdr layout on indra. One workspace per project; lead dispatches and reviews by risk tier, workers coordinate through PRs and STATUS.md instead of a lead watching panes, fresh-context reviewer as a permanent pane role. First run: DOGSRUN Next.js 16.5.1 bump.
+
 ## 0.1.1 — 2026-12-12
 
 - Added `risk-tiered-review` (made skill 8, plugin 13): review agent-written code by risk, not by line count. Seven layers from pre-PR verification to fast rollback, fresh-context AI review, human approval scaled by blast radius, incident loop. Modeled on Anthropic's Claude Code team practice.
