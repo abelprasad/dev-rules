@@ -5,7 +5,7 @@ Laziest working solution: YAGNI, stdlib first, one line before fifty.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install local-ponytail@abelprasad
 ```
 

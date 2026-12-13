@@ -7,14 +7,14 @@ Two ways in. Plugin install is recommended; copy-install is for every other harn
 Inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install <plugin>@abelprasad
 ```
 
 Or in one command (Claude Code 2.1.275+):
 
 ```
-/plugin install <plugin> --marketplace abelprasad/skills
+/plugin install <plugin> --marketplace abelprasad/dev-rules
 ```
 
 Plugins (one per vendored skill):

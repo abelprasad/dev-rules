@@ -5,7 +5,7 @@ ADRs, CLI product, privacy rule, dev-copy rule, presence. Package a repo like a 
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install repo-packaging@abelprasad
 ```
 

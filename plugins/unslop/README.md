@@ -5,7 +5,7 @@ Turns AI-looking UI into a designed interface with its own character.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install unslop@abelprasad
 ```
 

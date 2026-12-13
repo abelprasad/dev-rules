@@ -5,7 +5,7 @@ Motion design principles: timing, easing, choreography, Disney principles for UI
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install motion-design@abelprasad
 ```
 

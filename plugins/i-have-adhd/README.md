@@ -5,7 +5,7 @@ ADHD output protocol: action first, numbered steps, no preamble.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install i-have-adhd@abelprasad
 ```
 

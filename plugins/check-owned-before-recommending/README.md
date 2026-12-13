@@ -5,7 +5,7 @@ Check what Abel already owns before recommending a product.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install check-owned-before-recommending@abelprasad
 ```
 

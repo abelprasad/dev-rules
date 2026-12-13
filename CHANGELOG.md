@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 — 2026-12-12
+
+- Renamed the repo from `skills` to `dev-rules`: this is Abel's workflow repo, meant to be cloned onto any device. Old URLs redirect. Install commands and docs updated to `abelprasad/dev-rules`; ADRs left immutable. The GitHub Pages explorer still lives at abelprasad.github.io/skills (separate site repo, API redirect covers the rename).
+
 ## 0.1.2 — 2026-12-12
 
 - Added `herdr-workflow` (made tool 8): multi-agent Herdr layout on indra. One workspace per project; lead dispatches and reviews by risk tier, workers coordinate through PRs and STATUS.md instead of a lead watching panes, fresh-context reviewer as a permanent pane role. First run: DOGSRUN Next.js 16.5.1 bump.

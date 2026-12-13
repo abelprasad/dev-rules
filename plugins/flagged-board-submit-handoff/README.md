@@ -5,7 +5,7 @@ Spot a flagged job board and hand off to Abel fast with a cheat sheet.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install flagged-board-submit-handoff@abelprasad
 ```
 

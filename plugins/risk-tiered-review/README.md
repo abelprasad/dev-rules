@@ -5,6 +5,6 @@ Review agent-written code by risk, not by line count: seven layers, fresh-contex
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install risk-tiered-review@abelprasad
 ```

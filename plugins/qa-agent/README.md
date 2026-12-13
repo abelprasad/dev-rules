@@ -5,7 +5,7 @@ Checklist QA with screenshots and a plain-English HTML report.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install qa-agent@abelprasad
 ```
 

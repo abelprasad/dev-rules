@@ -1,6 +1,6 @@
-# skills
+# dev-rules
 
-One repo for everything Abel likes and makes: skills, tools, and plugins, in one place, installable in one go.
+Abel's dev workflow in one repo: skills, tools, and plugins, copyable to any device and installable in one go.
 
 Built by [Abel Prasad](https://www.linkedin.com/in/abel-prasad) — [abelprasad.dev](https://abelprasad.dev)
 
@@ -26,7 +26,7 @@ Prerequisites: git, and Python 3.10+ on PATH (steps 4–7 need it).
 ### Step 1 — Clone the repo
 
 ```powershell
-git clone https://github.com/abelprasad/skills
+git clone https://github.com/abelprasad/dev-rules
 cd skills
 ```
 
@@ -160,14 +160,14 @@ The ADR skill (`architecture-decision-record`) is CC BY-NC-SA 4.0 — linked onl
 **Plugin (recommended).** Inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install <plugin>@abelprasad
 ```
 
 Or in one command (Claude Code 2.1.275+):
 
 ```
-/plugin install <plugin> --marketplace abelprasad/skills
+/plugin install <plugin> --marketplace abelprasad/dev-rules
 ```
 
 **Copy-install.** For any harness (Claude Code, Cursor, Copilot, Codex, Gemini CLI, OpenCode, local `~/.agents/skills`):

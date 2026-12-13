@@ -5,7 +5,7 @@ File in a blocking portal with screenshots instead of driving it.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install screenshot-guided-portal-filing@abelprasad
 ```
 

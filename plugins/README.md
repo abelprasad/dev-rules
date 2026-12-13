@@ -7,14 +7,14 @@ One Claude Code plugin per vendored skill, installable as a marketplace.
 Inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install <plugin>@abelprasad
 ```
 
 Or in one command (Claude Code 2.1.275+):
 
 ```
-/plugin install <plugin> --marketplace abelprasad/skills
+/plugin install <plugin> --marketplace abelprasad/dev-rules
 ```
 
 The marketplace manifest is `.claude-plugin/marketplace.json` at the repo root.

@@ -5,7 +5,7 @@
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install summary@abelprasad
 ```
 

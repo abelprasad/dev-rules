@@ -5,7 +5,7 @@ Design bundle: shadcn + Tailwind, brand, banners, slides.
 Install inside a Claude Code session:
 
 ```
-/plugin marketplace add abelprasad/skills
+/plugin marketplace add abelprasad/dev-rules
 /plugin install local-ui-ux-pro-max@abelprasad
 ```
 
