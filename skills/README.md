@@ -13,6 +13,7 @@ Vendored verbatim from `~/workspace/custom-skills/` (and the qa-agent scaffold).
 | [check_owned_before_recommending](made/check_owned_before_recommending/) | Check what I already own before recommending a product. | Learned skill |
 | [flagged_board_submit_handoff](made/flagged_board_submit_handoff/) | Spot a flagged job board and hand off fast with a cheat sheet. | Learned skill |
 | [screenshot_guided_portal_filing](made/screenshot_guided_portal_filing/) | File in a blocking portal with screenshots instead of driving it. | Learned skill |
+| [risk-tiered-review](made/risk-tiered-review/) | Review agent-written code by risk, not line count: seven layers, fresh-context review, fast rollback. Standalone repo: [abelprasad/risk-tiered-review](https://github.com/abelprasad/risk-tiered-review). | Dec 12, 2026 |
 
 ## Liked — vendored
 
